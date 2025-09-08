@@ -1,0 +1,121 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom right, #f0f4f8, #e3f2fd);
+  color: #333;
+  overflow-x: hidden;
+}
+
+.hero-header {
+  background: url('/Nariño/img/NARIÑO.jpg') center/cover no-repeat;
+  height: 60vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-header .overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  animation: fadeInOverlay 1.2s ease-out;
+}
+
+@keyframes fadeInOverlay {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.hero-header h1 {
+  font-size: 2.8em;
+  margin-bottom: 10px;
+}
+
+.hero-header p {
+  font-size: 1.2em;
+  letter-spacing: 0.5px;
+}
+
+.content-container {
+  padding: 60px 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  max-width: 1000px;
+  margin: auto;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  animation: fadeInCard 1.2s ease-out;
+}
+
+@keyframes fadeInCard {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.principal-img {
+  width: 100%;
+  transition: transform 0.5s ease;
+  display: block;
+}
+
+.image-wrapper:hover .principal-img {
+  transform: scale(1.05);
+}
+
+.text-content {
+  padding: 40px;
+  text-align: justify;
+}
+
+.text-content h2 {
+  font-size: 2em;
+  color: #d62828;
+  margin-bottom: 20px;
+}
+
+.text-content p {
+  font-size: 1.1em;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.volver {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #d62828;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.volver:hover {
+  background-color: #a00000;
+  transform: scale(1.05);
+}
+
+footer {
+  background-color: #d62828;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 0.9em;
+  margin-top: 60px;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+}

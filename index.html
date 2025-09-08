@@ -4,38 +4,46 @@
   <meta charset="UTF-8">
   <title>Sur Occidente Colombiano</title>
   <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <header>
-    <h1>Sur Occidente Colombiano</h1>
-    <p>Explora los departamentos de Valle del Cauca, Cauca y Nariño</p>
+  <header class="hero-header">
+    <div class="overlay">
+      <h1>Sur Occidente Colombiano</h1>
+      <p>Explora los departamentos de Valle del Cauca, Cauca y Nariño</p>
+    </div>
   </header>
 
-  <img src="img/SUROCCIDENTE.jpg" alt="Mapa Sur Occidente Colombiano" class="principal-img">
+  <main class="content-container">
+    <section class="card fade-in">
+      <img src="/img/SUROCCIDENTE.jpg" alt="Mapa Sur Occidente Colombiano" class="principal-img">
 
-  <section id="descripcion">
-    <h2>Descripción General</h2>
-    <p>El Sur Occidente colombiano integra los departamentos de Valle del Cauca, Cauca y Nariño
-. Esta región se ha caracterizado por la conjugación 
-del accionar de los diferentes actores armados que hacen presencia
- y se disputan los territorios (agentes estatales, paramilitares e insurgentes), motivados por intereses geoestratégicos
- sobre el Puerto de Buenaventura, la salida hacia al pacífico y hacia el Ecuador. 
-También hacia las riquezas naturales,
- minerales y los yacimientos de hidrocarburos que posee la zona.
+      <div class="text-content">
+        <h2>Descripción General</h2>
+        <p>
+          El Sur Occidente colombiano integra los departamentos de Valle del Cauca, Cauca y Nariño.
+          Esta región se ha caracterizado por la conjugación del accionar de los diferentes actores armados
+          que hacen presencia y se disputan los territorios (agentes estatales, paramilitares e insurgentes),
+          motivados por intereses geoestratégicos sobre el Puerto de Buenaventura, la salida hacia el Pacífico
+          y hacia el Ecuador. También hacia las riquezas naturales, minerales y los yacimientos de hidrocarburos
+          que posee la zona.
 
-La implementación de megaproyectos como parte de las apuestas por el desarrollo económico del país, 
-se está dando cada vez con mayor fuerza en territorios de titulación colectiva en donde habita población afrocolombiana.
-</p> <!-- Aquí puedes pegar tu texto descriptivo -->
-  </section>
+          La implementación de megaproyectos como parte de las apuestas por el desarrollo económico del país
+          se está dando cada vez con mayor fuerza en territorios de titulación colectiva en donde habita
+          población afrocolombiana.
+        </p>
+      </div>
+    </section>
 
-  <nav>
-    <ul>
-      <li><a href="valle.html">Valle del Cauca</a></li>
-      <li><a href="cauca.html">Cauca</a></li>
-      <li><a href="narino.html">Nariño</a></li>
-    </ul>
-  </nav>
+    <nav class="nav-links">
+      <ul>
+        <li><a href="valle.html">Valle del Cauca</a></li>
+        <li><a href="cauca.html">Cauca</a></li>
+        <li><a href="Nariño/img/index.html">Nariño</a></li>
+      </ul>
+    </nav>
+  </main>
 
   <footer>
     <p>Proyecto desarrollado por Danny Fernando Muñoz Pantoja</p>
